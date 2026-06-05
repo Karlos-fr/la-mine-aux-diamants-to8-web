@@ -1411,7 +1411,7 @@
     {
       "x": 9,
       "y": 5,
-      "type": "monster"
+      "type": "specialCreature"
     },
     {
       "x": 11,
@@ -1821,7 +1821,7 @@
     {
       "x": 26,
       "y": 7,
-      "type": "monster"
+      "type": "specialCreature"
     },
     {
       "x": 27,
@@ -2131,7 +2131,7 @@
     {
       "x": 19,
       "y": 9,
-      "type": "monster"
+      "type": "specialCreature"
     },
     {
       "x": 22,
@@ -3661,47 +3661,47 @@
     {
       "x": 14,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 15,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 16,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 17,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 18,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 19,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 20,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 21,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 22,
       "y": 18,
-      "type": "monster"
+      "type": "transformerBlock"
     },
     {
       "x": 23,
@@ -4173,7 +4173,7 @@
     {
       "x": 9,
       "y": 5,
-      "type": "monster"
+      "type": "specialCreature"
     },
     {
       "x": 18,
@@ -4193,7 +4193,7 @@
     {
       "x": 26,
       "y": 7,
-      "type": "monster"
+      "type": "specialCreature"
     },
     {
       "x": 29,
@@ -4218,7 +4218,7 @@
     {
       "x": 19,
       "y": 9,
-      "type": "monster"
+      "type": "specialCreature"
     },
     {
       "x": 29,
@@ -4284,51 +4284,6 @@
       "x": 20,
       "y": 16,
       "type": "diamond"
-    },
-    {
-      "x": 14,
-      "y": 18,
-      "type": "monster"
-    },
-    {
-      "x": 15,
-      "y": 18,
-      "type": "monster"
-    },
-    {
-      "x": 16,
-      "y": 18,
-      "type": "monster"
-    },
-    {
-      "x": 17,
-      "y": 18,
-      "type": "monster"
-    },
-    {
-      "x": 18,
-      "y": 18,
-      "type": "monster"
-    },
-    {
-      "x": 19,
-      "y": 18,
-      "type": "monster"
-    },
-    {
-      "x": 20,
-      "y": 18,
-      "type": "monster"
-    },
-    {
-      "x": 21,
-      "y": 18,
-      "type": "monster"
-    },
-    {
-      "x": 22,
-      "y": 18,
-      "type": "monster"
     },
     {
       "x": 27,
